@@ -32,7 +32,7 @@ export const Footer: React.FC = () => {
                 className="w-32 h-auto"
               />
               <p className="text-center md:text-left text-white/90 text-sm leading-relaxed">
-                Detectamos fugas de agua en casas, piscinas, calefacción y tuberías. Atención rápida y directa en toda la Región de Valparaíso (Viña del Mar, Valparaíso, Concón, Reñaca, Quilpué y alrededores).
+                Especialistas en detección de fugas de agua sin romper en casas, piscinas, calefacción y tuberías. Atención personalizada y directa en toda la V Región (Valparaíso) y VI Región (O&apos;Higgins).
               </p>
             </div>
             <div className="flex flex-col items-center gap-1 md:items-start">
@@ -46,10 +46,10 @@ export const Footer: React.FC = () => {
             </div>
           </div>
 
-          {/* V Region Location Info */}
-          <div className="flex flex-col gap-6">
+          {/* V & VI Region Location Info */}
+          <div className="flex flex-col gap-6 max-w-md">
             <div className="flex flex-col items-center gap-2 md:items-start">
-              <h4 className="text-lg font-bold text-accent">Región de Valparaíso</h4>
+              <h4 className="text-lg font-bold text-accent">Atención Personalizada — V y VI Región</h4>
               <ul className="space-y-2 text-sm text-white/90">
                 <li className="text-center md:text-left">
                   <strong className="text-white">WhatsApp &amp; Emergencias:</strong>{' '}
@@ -64,8 +64,11 @@ export const Footer: React.FC = () => {
                   </a>
                 </li>
 
-                <li className="text-center md:text-left text-xs text-white/70">
-                  Cobertura directa: Viña del Mar, Valparaíso, Concón, Reñaca, Quilpué, Villa Alemana, Quillota, San Antonio, Los Andes.
+                <li className="text-center md:text-left text-xs text-white/75">
+                  <strong className="text-white/90">V Región:</strong> Viña del Mar, Valparaíso, Concón, Reñaca, Quilpué, Villa Alemana, Quillota, San Antonio, Los Andes.
+                </li>
+                <li className="text-center md:text-left text-xs text-white/75">
+                  <strong className="text-white/90">VI Región:</strong> Rancagua, Machalí, San Fernando, Rengo, Santa Cruz, Graneros, San Vicente, Pichilemu.
                 </li>
               </ul>
             </div>
@@ -74,7 +77,7 @@ export const Footer: React.FC = () => {
 
         {/* Bottom Bar */}
         <div className="flex flex-col items-center w-full gap-4 pt-6 border-t border-white/20 md:flex-row md:justify-between text-xs text-white/70">
-          <p>HomeFugas.cl © 2025 - Todos los derechos reservados. Región de Valparaíso.</p>
+          <p>HomeFugas.cl © 2026 - Todos los derechos reservados. Atención personalizada en V y VI Región.</p>
         </div>
       </div>
     </footer>

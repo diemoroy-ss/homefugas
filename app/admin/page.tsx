@@ -418,15 +418,27 @@ export default function AdminPage() {
                 className="bg-slate-50 border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm text-slate-900 font-medium focus:bg-white focus:outline-none focus:ring-2 focus:ring-purple-500 transition cursor-pointer"
               >
                 <option value="Todas">Todas las Comunas</option>
-                <option value="Viña del Mar">Viña del Mar</option>
-                <option value="Valparaíso">Valparaíso</option>
-                <option value="Concón">Concón</option>
-                <option value="Reñaca">Reñaca</option>
-                <option value="Quilpué">Quilpué</option>
-                <option value="Villa Alemana">Villa Alemana</option>
-                <option value="Quillota">Quillota</option>
-                <option value="San Antonio">San Antonio</option>
-                <option value="Los Andes">Los Andes</option>
+                <optgroup label="V Región (Valparaíso)">
+                  <option value="Viña del Mar">Viña del Mar</option>
+                  <option value="Valparaíso">Valparaíso</option>
+                  <option value="Concón">Concón</option>
+                  <option value="Reñaca">Reñaca</option>
+                  <option value="Quilpué">Quilpué</option>
+                  <option value="Villa Alemana">Villa Alemana</option>
+                  <option value="Quillota">Quillota</option>
+                  <option value="San Antonio">San Antonio</option>
+                  <option value="Los Andes">Los Andes</option>
+                </optgroup>
+                <optgroup label="VI Región (O'Higgins)">
+                  <option value="Rancagua">Rancagua</option>
+                  <option value="Machalí">Machalí</option>
+                  <option value="San Fernando">San Fernando</option>
+                  <option value="Rengo">Rengo</option>
+                  <option value="Santa Cruz">Santa Cruz</option>
+                  <option value="Graneros">Graneros</option>
+                  <option value="San Vicente">San Vicente</option>
+                  <option value="Pichilemu">Pichilemu</option>
+                </optgroup>
               </select>
             </div>
 

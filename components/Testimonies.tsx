@@ -26,12 +26,15 @@ export const Testimonies: React.FC = () => {
   return (
     <div className="container flex flex-col gap-10 py-20 md:gap-14 mx-auto px-4 md:px-8">
       {/* Section title */}
-      <div className="flex flex-col gap-6 md:gap-2">
+      <div className="flex flex-col gap-4 md:gap-2 items-center">
+        <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-50 border border-amber-200 text-xs font-bold text-amber-800">
+          ★ 5.0 Calificación de clientes en V y VI Región
+        </span>
         <h2 className="text-3xl sm:text-4xl font-bold text-center text-gray-900">
           Nos recomiendan <span className="text-primary">quienes ya confiaron</span>
         </h2>
         <p className="text-center text-gray-600 max-w-2xl mx-auto">
-          La mayoría de nuestros nuevos clientes llegan por recomendación. Estas son algunas de sus experiencias.
+          La mayoría de nuestros nuevos clientes llegan por recomendación gracias a nuestra atención técnica personalizada.
         </p>
       </div>
 
@@ -45,8 +48,9 @@ export const Testimonies: React.FC = () => {
               alt="Cliente Marcela Puebla"
               className="w-12 h-12 rounded-full object-cover"
             />
-            <div className="flex flex-col gap-1">
+            <div className="flex flex-col gap-0.5">
               <h3 className="text-lg font-bold text-gray-900">Marcela Puebla</h3>
+              <span className="text-xs text-primary font-semibold">Viña del Mar · Fuga en departamento</span>
               <FiveStars />
             </div>
           </div>
@@ -63,8 +67,9 @@ export const Testimonies: React.FC = () => {
               alt="Cliente Fernando Urrutia"
               className="w-12 h-12 rounded-full object-cover"
             />
-            <div className="flex flex-col gap-1">
+            <div className="flex flex-col gap-0.5">
               <h3 className="text-lg font-bold text-gray-900">Fernando Urrutia</h3>
+              <span className="text-xs text-primary font-semibold">Concón · Detección con ultrasonido</span>
               <FiveStars />
             </div>
           </div>
@@ -81,8 +86,9 @@ export const Testimonies: React.FC = () => {
               alt="Cliente Antonia Soto"
               className="w-12 h-12 rounded-full object-cover"
             />
-            <div className="flex flex-col gap-1">
+            <div className="flex flex-col gap-0.5">
               <h3 className="text-lg font-bold text-gray-900">Antonia Soto</h3>
+              <span className="text-xs text-primary font-semibold">Rancagua · Detección y reparación</span>
               <FiveStars />
             </div>
           </div>

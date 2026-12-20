@@ -106,7 +106,7 @@ export const LeadForm: React.FC = () => {
             <div className="flex flex-col gap-1">
               <h2 className="text-2xl font-bold text-center">¡Recibimos tus datos!</h2>
               <p className="text-center text-sm text-gray-600">
-                Un técnico especialista en la Región de Valparaíso te contactará en unos minutos.
+                Un técnico especialista de la V y VI Región te contactará en unos minutos para darte atención personalizada.
               </p>
             </div>
           </div>
@@ -143,7 +143,7 @@ export const LeadForm: React.FC = () => {
           <div className="flex flex-col gap-2">
             <h2 className="text-2xl font-bold text-center text-gray-900">Agenda tu visita ahora</h2>
             <p className="text-center text-gray-600 text-sm">
-              Atención inmediata en la Región de Valparaíso
+              Atención personalizada en la V y VI Región
             </p>
           </div>
 
@@ -196,7 +196,7 @@ export const LeadForm: React.FC = () => {
 
             <div className="flex flex-col gap-2">
               <label htmlFor="commune" className="text-sm font-medium text-gray-700">
-                Comuna (V Región)<span className="text-red-500">*</span>
+                Comuna (V y VI Región)<span className="text-red-500">*</span>
               </label>
               <select
                 id="commune"
@@ -207,16 +207,29 @@ export const LeadForm: React.FC = () => {
                 required
                 disabled={isSubmitting}
               >
-                <option value="Viña del Mar">Viña del Mar</option>
-                <option value="Valparaíso">Valparaíso</option>
-                <option value="Concón">Concón</option>
-                <option value="Reñaca">Reñaca</option>
-                <option value="Quilpué">Quilpué</option>
-                <option value="Villa Alemana">Villa Alemana</option>
-                <option value="Quillota">Quillota</option>
-                <option value="San Antonio">San Antonio</option>
-                <option value="Los Andes">Los Andes / San Felipe</option>
-                <option value="Otra Comuna V Región">Otra Comuna V Región</option>
+                <optgroup label="V Región (Valparaíso)">
+                  <option value="Viña del Mar">Viña del Mar</option>
+                  <option value="Valparaíso">Valparaíso</option>
+                  <option value="Concón">Concón</option>
+                  <option value="Reñaca">Reñaca</option>
+                  <option value="Quilpué">Quilpué</option>
+                  <option value="Villa Alemana">Villa Alemana</option>
+                  <option value="Quillota">Quillota</option>
+                  <option value="San Antonio">San Antonio</option>
+                  <option value="Los Andes">Los Andes / San Felipe</option>
+                  <option value="Otra Comuna V Región">Otra Comuna V Región</option>
+                </optgroup>
+                <optgroup label="VI Región (O'Higgins)">
+                  <option value="Rancagua">Rancagua</option>
+                  <option value="Machalí">Machalí</option>
+                  <option value="San Fernando">San Fernando</option>
+                  <option value="Rengo">Rengo</option>
+                  <option value="Santa Cruz">Santa Cruz</option>
+                  <option value="Graneros">Graneros</option>
+                  <option value="San Vicente">San Vicente de Tagua Tagua</option>
+                  <option value="Pichilemu">Pichilemu</option>
+                  <option value="Otra Comuna VI Región">Otra Comuna VI Región</option>
+                </optgroup>
               </select>
             </div>
 

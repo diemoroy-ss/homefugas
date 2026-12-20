@@ -3,18 +3,20 @@ import Script from 'next/script';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Home Fugas - Detección Y Reparación de Fugas de Agua en Valparaíso y Viña del Mar',
+  title: 'Home Fugas - Detección y Reparación de Fugas de Agua | V y VI Región',
   description:
-    'Detectamos fugas de agua no visibles en casas, piscinas, calefacción y tuberías sin romper. Atención inmediata de emergencias en Viña del Mar, Valparaíso, Concón, Reñaca, Quilpué y toda la Región de Valparaíso.',
+    'Expertos en detección de fugas de agua sin romper con ultrasonido, gas trazador y termografía. Atención personalizada en la V Región (Valparaíso, Viña del Mar, Concón, Quilpué) y VI Región (Rancagua, Machalí, San Fernando, Rengo). Informe para Esval y Essbio.',
   keywords: [
     'detección de fugas valparaíso',
     'detección de fugas viña del mar',
+    'detección de fugas rancagua',
+    'detección de fugas machalí',
+    'detección de fugas san fernando',
     'fugas de agua concón',
     'gas trazador valparaíso',
     'ultrasonido fugas de agua',
     'reparación de fugas sin romper',
-    'filtraciones de agua reñaca',
-    'gasfitería especializada quilpué',
+    'informe tecnico esval essbio',
   ],
   icons: {
     icon: '/assets/images/favicon.png',

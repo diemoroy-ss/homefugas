@@ -15,14 +15,14 @@ export const Hero: React.FC = () => {
         <main className="flex flex-col gap-12 md:flex-row md:items-center md:justify-between md:gap-20">
           {/* Hero content */}
           <div className="flex flex-col gap-6 text-white max-w-xl">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/20 backdrop-blur-md text-xs font-semibold text-amber-300 w-fit">
-              📍 Exclusivo Región de Valparaíso &amp; Costa
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/20 backdrop-blur-md text-xs font-semibold text-amber-300 w-fit mx-auto md:mx-0">
+              📍 Atención Personalizada en la V y VI Región
             </div>
             <h1 className="text-4xl sm:text-5xl font-bold text-center md:text-left leading-tight">
               Detección y Reparación de Fugas de Agua Sin Romper
             </h1>
             <p className="text-lg text-center md:text-left text-white/90 leading-relaxed">
-              Detectamos fugas invisibles en casas, piscinas, calefacción y tuberías. Atención inmediata en <strong className="text-amber-300 font-semibold">Viña del Mar, Valparaíso, Concón, Reñaca, Quilpué, Villa Alemana, Quillota y San Antonio</strong>.
+              Detectamos fugas invisibles en casas, piscinas, calefacción y tuberías con <strong className="text-white font-semibold">atención técnica personalizada</strong> en la <strong className="text-amber-300 font-semibold">V Región</strong> (Viña del Mar, Valparaíso, Concón, Quilpué, Quillota, San Antonio) y <strong className="text-amber-300 font-semibold">VI Región</strong> (Rancagua, Machalí, San Fernando, Rengo y alrededores).
             </p>
             <div className="flex flex-wrap justify-center gap-2 md:justify-start">
               <span className="px-3 py-1 text-sm font-semibold border border-white/80 rounded-full backdrop-blur-sm">
@@ -49,7 +49,7 @@ export const Hero: React.FC = () => {
                 <span>Llamar: +56 9 3407 5797</span>
               </a>
               <span className="text-xs text-white/90 font-medium">
-                ⚡ Emergencias 24/7 en la V Región
+                ⚡ Atención personalizada en V y VI Región
               </span>
             </div>
           </div>
