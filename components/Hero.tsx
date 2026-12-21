@@ -6,9 +6,14 @@ import { LeadForm } from './LeadForm';
 
 export const Hero: React.FC = () => {
   return (
-    <div className="relative py-8 bg-radial-hero overflow-hidden">
+    <div className="relative py-8 bg-slate-950 overflow-hidden">
+      {/* Real technical background photo */}
       <div
-        className="absolute inset-0 bg-[url('/assets/images/hero-mobile-bg.png')] md:bg-[url('/assets/images/hero-desktop-bg.png')] bg-cover bg-center opacity-40 mix-blend-overlay pointer-events-none"
+        className="absolute inset-0 bg-[url('/assets/images/hero-bg-tech.jpg')] bg-cover bg-center pointer-events-none"
+      ></div>
+      {/* Brand dark-purple gradient overlay for crisp text readability */}
+      <div
+        className="absolute inset-0 bg-gradient-to-r from-[#1f003d]/92 via-[#310060]/80 to-[#1a0033]/70 pointer-events-none"
       ></div>
       <div className="container relative z-10 flex flex-col gap-24 md:pt-5 md:pb-20 md:gap-16 mx-auto px-4 md:px-8">
         <Header />

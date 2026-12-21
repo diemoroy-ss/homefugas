@@ -71,9 +71,9 @@ export const TechAndProcess: React.FC = () => {
           {/* Tech 1 */}
           <div className="flex flex-col overflow-hidden rounded-2xl bg-gray-50 border border-gray-200 hover:shadow-lg transition">
             <img
-              src="/assets/images/tech-geofono.svg"
-              alt="Detección de fugas con Geófono y Ultrasonido"
-              className="w-full h-44 object-cover"
+              src="/assets/images/tech-geofono.jpg"
+              alt="Técnico detectando fuga de agua con Geófono y Ultrasonido"
+              className="w-full h-52 object-cover"
             />
             <div className="flex flex-col gap-3 p-6 flex-1">
               <h3 className="text-xl font-bold text-gray-900">Geófono y Ultrasonido</h3>
@@ -89,9 +89,9 @@ export const TechAndProcess: React.FC = () => {
           {/* Tech 2 */}
           <div className="flex flex-col overflow-hidden rounded-2xl bg-gray-50 border border-gray-200 hover:shadow-lg transition">
             <img
-              src="/assets/images/tech-termografia.svg"
-              alt="Detección de filtraciones con Cámara Termográfica"
-              className="w-full h-44 object-cover"
+              src="/assets/images/tech-termografia.jpg"
+              alt="Técnico inspeccionando muro con Cámara Termográfica"
+              className="w-full h-52 object-cover"
             />
             <div className="flex flex-col gap-3 p-6 flex-1">
               <h3 className="text-xl font-bold text-gray-900">Cámara Termográfica</h3>
@@ -107,9 +107,9 @@ export const TechAndProcess: React.FC = () => {
           {/* Tech 3 */}
           <div className="flex flex-col overflow-hidden rounded-2xl bg-gray-50 border border-gray-200 hover:shadow-lg transition">
             <img
-              src="/assets/images/tech-gas-trazador.svg"
-              alt="Detección de microfugas con Gas Trazador Certificado"
-              className="w-full h-44 object-cover"
+              src="/assets/images/tech-gas-trazador.jpg"
+              alt="Técnico detectando microfuga con Gas Trazador Certificado"
+              className="w-full h-52 object-cover"
             />
             <div className="flex flex-col gap-3 p-6 flex-1">
               <h3 className="text-xl font-bold text-gray-900">Gas Trazador Certificado</h3>
