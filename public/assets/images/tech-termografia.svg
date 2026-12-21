@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340">
+  <defs>
+    <linearGradient id="bgThermo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <radialGradient id="heatSpot" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="30%" stop-color="#f97316"/>
+      <stop offset="65%" stop-color="#dc2626" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="scaleGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="35%" stop-color="#7c3aed"/>
+      <stop offset="70%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#fef08a"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="340" fill="url(#bgThermo)"/>
+  <!-- Thermal camera viewport -->
+  <rect x="85" y="38" width="430" height="264" rx="16" fill="#1e1b4b" stroke="#475569" stroke-width="3"/>
+  <!-- Wall tiles grid inside thermal view -->
+  <g stroke="#3b82f6" stroke-opacity="0.18" stroke-width="1">
+    <line x1="85" y1="104" x2="515" y2="104"/>
+    <line x1="85" y1="170" x2="515" y2="170"/>
+    <line x1="85" y1="236" x2="515" y2="236"/>
+    <line x1="170" y1="38" x2="170" y2="302"/>
+    <line x1="255" y1="38" x2="255" y2="302"/>
+    <line x1="340" y1="38" x2="340" y2="302"/>
+    <line x1="425" y1="38" x2="425" y2="302"/>
+  </g>
+  <!-- Thermal pipe path behind wall -->
+  <path d="M110 250 L270 250 L270 155 L455 155" fill="none" stroke="#ea580c" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.55"/>
+  <path d="M110 250 L270 250 L270 155 L455 155" fill="none" stroke="#facc15" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.85"/>
+  <!-- Leak heat bloom -->
+  <circle cx="270" cy="155" r="78" fill="url(#heatSpot)"/>
+  <!-- Crosshair on leak -->
+  <g stroke="#ffffff" stroke-width="2">
+    <circle cx="270" cy="155" r="16" fill="none"/>
+    <line x1="270" y1="131" x2="270" y2="143"/>
+    <line x1="270" y1="167" x2="270" y2="179"/>
+    <line x1="246" y1="155" x2="258" y2="155"/>
+    <line x1="282" y1="155" x2="294" y2="155"/>
+  </g>
+  <!-- Temp readout -->
+  <rect x="296" y="114" width="84" height="26" rx="6" fill="#0f172a" fill-opacity="0.85" stroke="#facc15" stroke-width="1"/>
+  <text x="310" y="131" fill="#fef08a" font-family="monospace" font-size="13" font-weight="700">38.4 °C</text>
+  <!-- Color scale bar -->
+  <rect x="480" y="68" width="14" height="196" rx="7" fill="url(#scaleGrad)"/>
+  <text x="466" y="60" fill="#fef08a" font-family="monospace" font-size="10">42°</text>
+  <text x="466" y="280" fill="#93c5fd" font-family="monospace" font-size="10">14°</text>
+  <!-- HUD badge -->
+  <rect x="102" y="54" width="150" height="26" rx="13" fill="#0f172a" fill-opacity="0.8"/>
+  <text x="116" y="71" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11" font-weight="700">TERMOGRAFÍA IR</text>
+</svg>

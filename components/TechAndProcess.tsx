@@ -69,52 +69,57 @@ export const TechAndProcess: React.FC = () => {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {/* Tech 1 */}
-          <div className="flex flex-col gap-4 p-7 rounded-2xl bg-gray-50 border border-gray-200 hover:shadow-lg transition">
-            <div className="w-12 h-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center">
-              <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3" />
-              </svg>
+          <div className="flex flex-col overflow-hidden rounded-2xl bg-gray-50 border border-gray-200 hover:shadow-lg transition">
+            <img
+              src="/assets/images/tech-geofono.svg"
+              alt="Detección de fugas con Geófono y Ultrasonido"
+              className="w-full h-44 object-cover"
+            />
+            <div className="flex flex-col gap-3 p-6 flex-1">
+              <h3 className="text-xl font-bold text-gray-900">Geófono y Ultrasonido</h3>
+              <p className="text-sm text-gray-600 leading-relaxed">
+                Detecta frecuencias acústicas producidas por el agua a presión escapando de cañerías subterráneas bajo radier, hormigón, cerámica o jardines.
+              </p>
+              <span className="text-xs font-semibold text-primary mt-auto pt-2">
+                Ideal para: Matrices de agua potable y patios
+              </span>
             </div>
-            <h3 className="text-xl font-bold text-gray-900">Geófono y Ultrasonido</h3>
-            <p className="text-sm text-gray-600 leading-relaxed">
-              Detecta frecuencias acústicas producidas por el agua a presión escapando de cañerías subterráneas bajo radier, hormigón, cerámica o jardines.
-            </p>
-            <span className="text-xs font-semibold text-primary mt-auto">
-              Ideal para: Matrices de agua potable y patios
-            </span>
           </div>
 
           {/* Tech 2 */}
-          <div className="flex flex-col gap-4 p-7 rounded-2xl bg-gray-50 border border-gray-200 hover:shadow-lg transition">
-            <div className="w-12 h-12 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center">
-              <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
-              </svg>
+          <div className="flex flex-col overflow-hidden rounded-2xl bg-gray-50 border border-gray-200 hover:shadow-lg transition">
+            <img
+              src="/assets/images/tech-termografia.svg"
+              alt="Detección de filtraciones con Cámara Termográfica"
+              className="w-full h-44 object-cover"
+            />
+            <div className="flex flex-col gap-3 p-6 flex-1">
+              <h3 className="text-xl font-bold text-gray-900">Cámara Termográfica</h3>
+              <p className="text-sm text-gray-600 leading-relaxed">
+                Escaneo infrarrojo de alta resolución que visualiza diferencias térmicas y acumulación de humedad detrás de muros, cielos y pisos sin tocar la superficie.
+              </p>
+              <span className="text-xs font-semibold text-primary mt-auto pt-2">
+                Ideal para: Agua caliente, losa radiante y muros
+              </span>
             </div>
-            <h3 className="text-xl font-bold text-gray-900">Cámara Termográfica</h3>
-            <p className="text-sm text-gray-600 leading-relaxed">
-              Escaneo infrarrojo de alta resolución que visualiza diferencias térmicas y acumulación de humedad detrás de muros, cielos y pisos sin tocar la superficie.
-            </p>
-            <span className="text-xs font-semibold text-primary mt-auto">
-              Ideal para: Agua caliente, losa radiante y muros
-            </span>
           </div>
 
           {/* Tech 3 */}
-          <div className="flex flex-col gap-4 p-7 rounded-2xl bg-gray-50 border border-gray-200 hover:shadow-lg transition">
-            <div className="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center">
-              <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
-              </svg>
+          <div className="flex flex-col overflow-hidden rounded-2xl bg-gray-50 border border-gray-200 hover:shadow-lg transition">
+            <img
+              src="/assets/images/tech-gas-trazador.svg"
+              alt="Detección de microfugas con Gas Trazador Certificado"
+              className="w-full h-44 object-cover"
+            />
+            <div className="flex flex-col gap-3 p-6 flex-1">
+              <h3 className="text-xl font-bold text-gray-900">Gas Trazador Certificado</h3>
+              <p className="text-sm text-gray-600 leading-relaxed">
+                Inyectamos una mezcla segura e inocua (95% nitrógeno / 5% hidrógeno) que emerge justo en el punto de la rotura, incluso en microfugas silenciosas.
+              </p>
+              <span className="text-xs font-semibold text-primary mt-auto pt-2">
+                Ideal para: Piscinas y microfugas profundas
+              </span>
             </div>
-            <h3 className="text-xl font-bold text-gray-900">Gas Trazador Certificado</h3>
-            <p className="text-sm text-gray-600 leading-relaxed">
-              Inyectamos una mezcla segura e inocua (95% nitrógeno / 5% hidrógeno) que emerge justo en el punto de la rotura, incluso en microfugas silenciosas.
-            </p>
-            <span className="text-xs font-semibold text-primary mt-auto">
-              Ideal para: Piscinas y microfugas profundas
-            </span>
           </div>
         </div>
 
